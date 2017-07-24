@@ -1,1 +1,1 @@
-Welcome to the go-list wiki!
+一个完整的搜索包含搜索服务和搜索页面展示两大部分组成。
